@@ -1,0 +1,13 @@
+package com.nekocoder.widgets;
+
+import android.app.Activity;
+import android.os.Bundle;
+
+/** Pantalla con las instrucciones. */
+public class MainActivity extends Activity {
+    @Override
+    protected void onCreate(Bundle state) {
+        super.onCreate(state);
+        setContentView(R.layout.activity_main);
+    }
+}

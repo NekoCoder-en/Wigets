@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.nekocoder.widgets'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.nekocoder.widgets'
+        minSdk 28
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+
+    buildTypes {
+        // Se compila la variante debug: va firmada y se puede instalar directamente.
+        debug {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // La app no usa librerías; esto es solo para las pruebas.
+    testImplementation 'junit:junit:4.13.2'
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wigets</string>
+    <string name="tap_to_pick">Toca para elegir</string>
+    <string name="error_image">No se pudo usar esa imagen</string>
+    <string name="instructions">Para agregar un widget, mantén presionada tu pantalla de inicio, entra a Widgets y elige Wigets.\n\nToca un widget para cambiar su foto o GIF.</string>
+</resources>
